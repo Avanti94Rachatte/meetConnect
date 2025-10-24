@@ -1,0 +1,44 @@
+.gitignore ---
+
+
+```
+node_modules/
+.env
+/dist
+.DS_Store
+coverage/
+
+
+
+
+
+
+--- README.md ---
+
+
+```md
+# MeetConnect — Backend
+
+
+Node + Express + MongoDB backend for MeetConnect (Interview scheduling app).
+
+
+## Quick start
+
+
+1. Copy `.env.example` to `.env` and fill values.
+2. Install dependencies: `npm install`
+3. Run seed (optional): `npm run seed`
+4. Start dev server: `npm run dev`
+
+
+API base: `/api` (e.g. `/api/auth`, `/api/interviews`)
+
+
+## Scripts
+
+
+- `npm run dev` — start nodemon
+- `npm start` — start production
+- `npm run seed` — seed demo data
+```
